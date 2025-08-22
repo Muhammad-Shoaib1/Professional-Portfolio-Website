@@ -1,0 +1,30 @@
+@use "../custom" as *;
+@use "../components/mixins" as *;
+nav.menu {
+  @include gradient;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px,
+    rgba(0, 0, 0, 0.3) 0px 30px 60px -30px;
+  .navbar-toggler {
+    box-shadow: none;
+    border: none;
+    outline: none;
+  }
+  li {
+    margin: 0 0.35rem;
+    a {
+      font-weight: 700;
+      font-size: 1.05rem;
+      transition: color 0.3s ease;
+    }
+  }
+}
+@media (max-width: 992px) {
+  nav.menu {
+    li {
+      margin: 0.4rem 0;
+      .mainBtn {
+        display: none;
+      }
+    }
+  }
+}

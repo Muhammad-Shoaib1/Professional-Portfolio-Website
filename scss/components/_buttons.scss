@@ -1,0 +1,36 @@
+@use "../custom" as *;
+@use "../components/mixins" as *;
+
+.mainBtn {
+  position: relative;
+  display: inline-block;
+  background: $white;
+  color: $black;
+  font-size: 1.05rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 2rem;
+  padding: 0.9rem;
+  padding-right: 4rem;
+  transition: all 0.3s ease-in-out;
+  &:hover {
+    @include gradient;
+    color: $white;
+    box-shadow: rgba(255, 255, 255, 0.45) 0px 0px 25px;
+    i {
+      color: $black;
+      background: $white;
+    }
+  }
+  i {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 1rem;
+    @include gradient;
+    padding: 0.7rem;
+    border-radius: 50%;
+    color: $white;
+    transition: all 0.3s ease-in-out;
+  }
+}

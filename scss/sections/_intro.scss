@@ -1,0 +1,40 @@
+@use "../components/buttons" as *;
+@use "../custom" as *;
+@use "..//components/mixins" as *;
+
+#home {
+  padding: 10rem 0 0 0;
+  @include gradient;
+  color: $white;
+  div {
+    .row {
+      div {
+        .playBox {
+          a {
+            span i {
+              font-size: 5rem;
+            }
+            span.firstBorder {
+              display: inline-block;
+              width: 6rem;
+              height: 6rem;
+              border-radius: 50%;
+              border: 0.5rem solid #fff;
+              animation: playBtn 2s linear infinite;
+              animation-delay: 1s;
+            }
+            span.secondBorder {
+              display: inline-block;
+              width: 7rem;
+              height: 7rem;
+              border-radius: 50%;
+              border: 0.5rem solid #ddd;
+              animation: playBtn 2s linear infinite;
+              animation-delay: 1.2s
+            }
+          }
+        }
+      }
+    }
+  }
+}

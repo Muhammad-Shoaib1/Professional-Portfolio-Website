@@ -1,0 +1,41 @@
+@use 'custom' as *;
+
+// import the components
+@use 'components/animations';
+@use 'components/buttons';
+@use 'components/mixins';
+@use 'components/typography';
+
+@use 'sections/companies';
+@use 'sections/FAQ';
+@use 'sections/footer';
+@use 'sections/get-started';
+@use 'sections/intro';
+@use 'sections/navbar';
+@use 'sections/portfolio';
+@use 'sections/services';
+@use 'sections/testimonials';
+
+
+
+
+@media (max-width: 1200px) {
+  :root{
+    font-size: 15px;
+  }
+}
+@media (max-width: 992px) {
+  :root{
+    font-size: 14px;
+  }
+}
+@media (max-width: 768px) {
+  :root{
+    font-size: 14px;
+  }
+}
+@media (max-width: 400px) {
+  :root{
+    font-size: 13px;
+  }
+}
